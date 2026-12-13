@@ -1,0 +1,10 @@
+# Generated application logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+
+# Python cache
+__pycache__/
+*.pyc
