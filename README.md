@@ -93,6 +93,16 @@ The monitor reports an unhealthy status if:
 - Memory usage reaches or exceeds 85%.
 - The HTTP endpoint does not return status 200 or the request fails.
 
+## Exit Codes
+
+| Exit Code | Meaning |
+|---|---|
+| 0 | All health checks passed |
+| 1 | One or more health checks failed |
+
+These exit codes can be used by automation tools and CI/CD pipelines
+to determine the health-monitoring result.
+
 ## Technologies Used
 
 - Linux / Ubuntu
